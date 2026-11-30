@@ -19,13 +19,15 @@
     display: flex;
     align-items: center;
 }
+.page-header-logo a {
+    flex: 1 0;
+}
 .logo {
     margin: 0;
     width: auto;
     margin-right: 0.25rem;
     vertical-align: middle;
     fill: currentColor;
-    flex: 1 0;
 }
 .sitetitle {
     text-align: center;
