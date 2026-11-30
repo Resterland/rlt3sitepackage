@@ -6,8 +6,8 @@
 .page-header {
     display: grid;
     grid-template-areas:
-    "logo nav nav"
-    "bread bread bread";
+    "logo nav"
+    "bread bread";
     /*grid-template-rows: var(--navigation-height) var(--breadcrumbs-bar-height);*/
     /*grid-template-columns: 2fr 3fr 1fr;*/
     background: var(--accent-color);
@@ -22,7 +22,7 @@
 }
 .logo {
      margin: 0;
-     width: var(--step-2);
+     width: auto;
      margin-right: 0.25rem;
      vertical-align: middle;
      fill: currentColor;
