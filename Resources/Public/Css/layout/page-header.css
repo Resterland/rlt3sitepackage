@@ -9,7 +9,7 @@
     "logo nav nav"
     "bread bread bread";
     /*grid-template-rows: var(--navigation-height) var(--breadcrumbs-bar-height);*/
-    grid-template-columns: 1fr 3fr 1fr;
+    grid-template-columns: 2fr 3fr 1fr;
     background: var(--accent-color);
     color: var(--accent-text);
 }
@@ -22,7 +22,7 @@
 }
 .logo {
      margin: 0;
-     width: calc(var(--step-3) + 0.75rem);
+     width: var(--step-2);
      margin-right: 0.25rem;
      vertical-align: middle;
      fill: currentColor;
