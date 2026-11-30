@@ -20,16 +20,18 @@
     align-items: center;
 }
 .logo {
-     margin: 0;
-     width: auto;
-     margin-right: 0.25rem;
-     vertical-align: middle;
-     fill: currentColor;
- }
+    margin: 0;
+    width: auto;
+    margin-right: 0.25rem;
+    vertical-align: middle;
+    fill: currentColor;
+    flex: 1 0;
+}
 .sitetitle {
     text-align: center;
     font-family: var(--font-family-chewy);
     text-shadow: 0.1rem 0.1rem 0.1rem var(--text-shadow-color);
+    flex: 2 0;
 }
 .sitetitle a:link {
     text-decoration: none;
