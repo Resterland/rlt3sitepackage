@@ -8,8 +8,7 @@
     grid-template-areas:
     "logo nav"
     "bread bread";
-    /*grid-template-rows: var(--navigation-height) var(--breadcrumbs-bar-height);*/
-    /*grid-template-columns: 2fr 3fr 1fr;*/
+    grid-template-columns: 1fr 3fr;
     background: var(--accent-color);
     color: var(--accent-text);
 }
