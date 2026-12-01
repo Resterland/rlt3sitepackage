@@ -2,6 +2,7 @@ img,
 picture,
 video {
     max-width: 100%;
+    height: auto;
 }
 .logo {
     width: calc(var(--step-3) + 0.75rem);
