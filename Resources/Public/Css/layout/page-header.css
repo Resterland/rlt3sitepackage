@@ -18,12 +18,15 @@
     color: var(--warning-text);
     display: flex;
     align-items: center;
-    height: var(--navigation-height);
+}
+.page-header-logo a {
+    flex: min-content;
 }
 .sitetitle {
     text-align: center;
     font-family: var(--font-family-chewy);
     text-shadow: 0.1rem 0.1rem 0.1rem var(--text-shadow-color);
+    flex: min-content;
 }
 .sitetitle a:link {
     text-decoration: none;
