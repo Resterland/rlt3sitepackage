@@ -1,10 +1,20 @@
-img, picture, video { max-width: 100%; height: auto; }
+img,
+picture,
+video {
+    width: min(100%, 25em);
+}
 /* Logo Image */
 /* img.logo {
+    width: auto;
+    margin-right: 0.25rem;
+    vertical-align: middle;
+    fill: currentColor;
    margin: 0;
-    width: calc(var(--step-3) + 0.75rem);
     padding-right: 0.25rem;
     vertical-align: middle;
     fill: currentColor;
+.logo {
+    width: calc(var(--step-3) + 0.75rem);
+}
 }
 */

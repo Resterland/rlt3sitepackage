@@ -22,13 +22,6 @@
 .page-header-logo a {
     flex: 0 0 auto;
 }
-.logo {
-    margin: 0;
-    width: auto;
-    margin-right: 0.25rem;
-    vertical-align: middle;
-    fill: currentColor;
-}
 .sitetitle {
     text-align: center;
     font-family: var(--font-family-chewy);
