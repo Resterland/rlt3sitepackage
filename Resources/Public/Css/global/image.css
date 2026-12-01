@@ -4,8 +4,13 @@ video {
     max-width: 100%;
     height: auto;
 }
+/* Required to make image fluid in IE */
+
+img:not(.png) {
+    width: 100%;
+}
 .logo {
-    width: calc(var(--step-3) + 0.75rem);
+    width: 100%;
 }
 /* Logo Image */
 /* img.logo {
@@ -17,5 +22,6 @@ video {
     padding-right: 0.25rem;
     vertical-align: middle;
     fill: currentColor;
+    width: calc(var(--step-3) + 0.75rem);
 }
 */
