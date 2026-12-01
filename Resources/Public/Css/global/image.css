@@ -7,7 +7,7 @@ video {
 /* Required to make image fluid in IE */
 
 img:not(.png) {
-    width: 100%;
+    width: calc(var(--step-3) + 0.75rem);
 }
 .logo {
     width: 100%;

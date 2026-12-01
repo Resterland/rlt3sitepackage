@@ -20,7 +20,7 @@
     align-items: center;
 }
 .page-header-logo a {
-    flex: initial;
+    flex: auto;
 }
 .sitetitle {
     text-align: center;
