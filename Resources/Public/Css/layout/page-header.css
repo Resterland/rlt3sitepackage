@@ -22,6 +22,7 @@
 }
 .page-header-logo a {
     /*flex-basis: fit-content;*/
+    align-self: flex-end;
 }
 .sitetitle {
     text-align: center;
