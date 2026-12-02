@@ -4,13 +4,10 @@
     --font-line-ui: 1;
     --grow-1: 1;
     --shrink-1: 1;
-    --basis-1: 100px;
+    --basis-1: 5rem;
     --grow-2: 1;
     --shrink-2: 1;
-    --basis-2: 100px;
-    --grow-3: 1;
-    --shrink-3: 1;
-    --basis-3: 100px;
+    --basis-2: 5rem;
 }
 .page-header {
     display: grid;
@@ -44,10 +41,6 @@
     flex-grow: var(--grow-2);
     flex-shrink: var(--shrink-2);
     flex-basis: var(--basis-2);
-    /*background-color: #f39c12;
-    flex-grow: var(--grow-3);
-    flex-shrink: var(--shrink-3);
-    flex-basis: var(--basis-3);*/
 }
 .sitetitle a:link {
     text-decoration: none;
