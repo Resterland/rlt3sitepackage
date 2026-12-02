@@ -2,6 +2,15 @@
     --navigation-height: 5rem;
     --menu-button-padding: 0.125rem 0.25rem;
     --font-line-ui: 1;
+    --grow-1: 1;
+    --shrink-1: 1;
+    --basis-1: 100px;
+    --grow-2: 1;
+    --shrink-2: 1;
+    --basis-2: 100px;
+    --grow-3: 1;
+    --shrink-3: 1;
+    --basis-3: 100px;
 }
 .page-header {
     display: grid;
@@ -21,25 +30,24 @@
     /*gap: var(--grid-gutter);*/
     /*align-items: center;*/
 }
-.page-header-logo > * {
-    padding: 0.5rem;
-    flex: 1 100%;
-}
 .page-header-logo a {
-    /*flex-basis: fit-content;*/
-    /*align-self: flex-end;*/
-    /*width: 3rem;
-    height: 2rem;
-    margin: auto;*/
+    background-color: #e74c3c;
+    flex-grow: var(--grow-1);
+    flex-shrink: var(--shrink-1);
+    flex-basis: var(--basis-1);
 }
 .sitetitle {
     text-align: center;
     font-family: var(--font-family-chewy);
     text-shadow: 0.1rem 0.1rem 0.1rem var(--text-shadow-color);
-    /*flex: auto;*/
-    /*width: 7rem;
-    height: 4rem;
-    margin: auto;*/
+    background-color: #2ecc71;
+    flex-grow: var(--grow-2);
+    flex-shrink: var(--shrink-2);
+    flex-basis: var(--basis-2);
+    /*background-color: #f39c12;
+    flex-grow: var(--grow-3);
+    flex-shrink: var(--shrink-3);
+    flex-basis: var(--basis-3);*/
 }
 .sitetitle a:link {
     text-decoration: none;
