@@ -17,7 +17,8 @@
     background: var(--warning-color);
     color: var(--warning-text);
     display: flex;
-    align-items: center;
+    gap: var(--grid-gutter);
+    /*align-items: center;*/
 }
 .page-header-logo a {
     /*flex-basis: fit-content;*/
