@@ -17,18 +17,25 @@
     background: var(--warning-color);
     color: var(--warning-text);
     display: flex;
-    gap: var(--grid-gutter);
+    height: 5rem;
+    /*gap: var(--grid-gutter);*/
     /*align-items: center;*/
 }
 .page-header-logo a {
     /*flex-basis: fit-content;*/
-    align-self: flex-end;
+    /*align-self: flex-end;*/
+    width: 3rem;
+    height: 2rem;
+    margin: auto;
 }
 .sitetitle {
     text-align: center;
     font-family: var(--font-family-chewy);
     text-shadow: 0.1rem 0.1rem 0.1rem var(--text-shadow-color);
     /*flex: auto;*/
+    width: 7rem;
+    height: 4rem;
+    margin: auto;
 }
 .sitetitle a:link {
     text-decoration: none;
