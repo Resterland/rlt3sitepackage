@@ -20,13 +20,13 @@
     align-items: center;
 }
 .page-header-logo a {
-    flex: auto;
+    flex-basis: fit-content;
 }
 .sitetitle {
     text-align: center;
     font-family: var(--font-family-chewy);
     text-shadow: 0.1rem 0.1rem 0.1rem var(--text-shadow-color);
-    flex: auto;
+    /*flex: auto;*/
 }
 .sitetitle a:link {
     text-decoration: none;
