@@ -18,7 +18,6 @@
     color: var(--warning-text);
     display: flex;
     align-items: center;
-    justify-content: flex-start;
 }
 .page-header-logo a {
     /*flex-basis: fit-content;*/
