@@ -39,10 +39,10 @@
     font-family: var(--font-family-chewy);
     text-shadow: 0.1rem 0.1rem 0.1rem var(--text-shadow-color);
     background-color: #2ecc71;
-    flex: 1 1 min-content;
     /*flex-grow: 1;
     flex-shrink: 2;
     flex-basis: 3rem;*/
+    flex: 1 1 min-content;
 }
 .sitetitle a:link {
     text-decoration: none;
