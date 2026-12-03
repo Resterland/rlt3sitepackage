@@ -29,9 +29,10 @@
 }
 .page-header-logo > a {
     background-color: #e74c3c;
-    flex-grow: 1;
-    flex-shrink: 2;
-    flex-basis: 2rem;
+    /*flex-grow: 1;*/
+    /*flex-shrink: 2;*/
+    /*flex-basis: 2rem;*/
+    flex: 0 0 3rem;
 }
 .sitetitle {
     text-align: start;
@@ -39,8 +40,8 @@
     text-shadow: 0.1rem 0.1rem 0.1rem var(--text-shadow-color);
     background-color: #2ecc71;
     flex-grow: 1;
-    flex-shrink: 1;
-    flex-basis: 5rem;
+    flex-shrink: 2;
+    flex-basis: 3rem;
 }
 .sitetitle a:link {
     text-decoration: none;
