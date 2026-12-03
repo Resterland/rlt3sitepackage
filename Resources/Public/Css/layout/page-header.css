@@ -23,24 +23,24 @@
     background: var(--warning-color);
     color: var(--warning-text);
     display: flex;
-    /*height: 5rem;*/
-    /*gap: var(--space-1);*/
-    /*align-items: center;*/
+    height: var(--navigation-height);
+    gap: var(--space-1);
+    align-items: center;
 }
 .page-header-logo > a {
     background-color: #e74c3c;
-    flex-grow: var(--grow-1);
-    flex-shrink: var(--shrink-1);
-    flex-basis: var(--basis-1);
+    flex-grow: 1;
+    flex-shrink: 2;
+    flex-basis: 2rem;
 }
 .sitetitle {
-    text-align: center;
+    text-align: start;
     font-family: var(--font-family-chewy);
     text-shadow: 0.1rem 0.1rem 0.1rem var(--text-shadow-color);
     background-color: #2ecc71;
-    flex-grow: var(--grow-2);
-    flex-shrink: var(--shrink-2);
-    flex-basis: var(--basis-2);
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 5rem;
 }
 .sitetitle a:link {
     text-decoration: none;
@@ -167,7 +167,10 @@
 @media (width > 62.5rem) {
     :root {
         --navigation-height: 2.9rem;
-        --menu-button-padding: 0.25rem 0.25rem;
+        --menu-button-padding: 0.25rem 0.25rem;    }
+    .page-header-logo {
+        /*grid-area: logo;*/
+        height: var(--navigation-height);
     }
 
 }
