@@ -27,7 +27,7 @@
     /*gap: var(--space-1);*/
     /*align-items: center;*/
 }
-.page-header-logo a {
+.page-header-logo > a {
     background-color: #e74c3c;
     flex-grow: var(--grow-1);
     flex-shrink: var(--shrink-1);
