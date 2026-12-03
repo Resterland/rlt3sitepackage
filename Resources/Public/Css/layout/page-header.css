@@ -29,7 +29,7 @@
 }
 .page-header-logo > a {
     background-color: #e74c3c;
-    flex: 0 1 max-content;
+    /*flex: 0 1 max-content;*/
     /*flex-grow: 1;*/
     /*flex-shrink: 2;*/
     /*flex-basis: 2rem;*/
@@ -42,7 +42,7 @@
     /*flex-grow: 1;
     flex-shrink: 2;
     flex-basis: 3rem;*/
-    flex: 1 1 min-content;
+    /*flex: 1 1 min-content;*/
 }
 .sitetitle a:link {
     text-decoration: none;
