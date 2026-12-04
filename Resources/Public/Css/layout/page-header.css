@@ -11,7 +11,7 @@
 }
 .page-header {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 3fr 1fr;
     /*grid-template-areas:
     "logo logo nav"
     "bread bread bread";
