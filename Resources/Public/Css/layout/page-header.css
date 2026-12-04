@@ -45,7 +45,7 @@
         }
     }
 
-    &.sitetitle {
+    & > h1 {
         /* sub item of page-header-logo  */
         text-align: start;
         font-family: var(--font-family-chewy);
@@ -62,6 +62,24 @@
         }
     }
 }
+/*
+.sitetitle {
+    !* sub item of page-header-logo  *!
+    text-align: start;
+    font-family: var(--font-family-chewy);
+    text-shadow: 0.1rem 0.1rem 0.1rem var(--text-shadow-color);
+    background-color: #2ecc71;
+    !*flex-grow: 1;
+    flex-shrink: 2;
+    flex-basis: 3rem;*!
+    !*flex: 1 1 min-content;*!
+
+    & a:link {
+        !* sub item of sitetitle  *!
+        text-decoration: none;
+    }
+}
+*/
 .page-header-navi {
     /* grid item of page-header */
     background: var(--success-color);
