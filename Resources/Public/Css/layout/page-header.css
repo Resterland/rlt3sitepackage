@@ -58,7 +58,7 @@
 
         & > a:link {
             /* sub item of sitetitle  */
-            text-decoration: blink;
+            text-decoration: underline;
         }
     }
 }
