@@ -11,7 +11,7 @@
 }
 .page-header {
     display: grid;
-    grid-template-columns: minmax(2.5rem, 5rem) 3fr;
+    grid-template-columns: min-content 1fr;
     gap: 0.25rem;
     /*grid-template-areas:
     "logo logo nav"
