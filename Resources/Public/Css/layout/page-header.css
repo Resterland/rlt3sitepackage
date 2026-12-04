@@ -28,6 +28,10 @@
     height: var(--navigation-height);
     gap: var(--space-1);
     align-items: center;
+    grid-column-start: 2;
+    grid-column-end: five;
+    grid-row-start: row1-start;
+    grid-row-end: 3;
 }
 .page-header-logo > a {
     /* sub item of page-header-logo  */
@@ -62,6 +66,10 @@
     /* grid item of page-header */
     background: var(--success-color);
     color: var(--success-text);
+    grid-column-start: 1;
+    grid-column-end: span col4-start;
+    grid-row-start: 2;
+    grid-row-end: span 2;
 }
 .breadcrumb-bar {
     /* grid item of page-header */
