@@ -26,7 +26,7 @@
    /* background: var(--warning-color);
     color: var(--warning-text);*/
     display: flex;
-    height: var(--navigation-height);
+    /*height: var(--navigation-height);*/
     gap: var(--space-1);
     align-items: center;
 
@@ -161,8 +161,8 @@
 }
 .breadcrumb-bar {
     /* grid item of page-header */
-    background: var(--error-color);
-    color: var(--error-text);
+    /*background: var(--error-color);
+    color: var(--error-text);*/
     grid-column: 1 / -1;
     display: flex;
     justify-content: end;
@@ -190,7 +190,7 @@
         --menu-button-padding: 0.25rem 0.25rem;    }
     .page-header-logo {
         /*grid-area: logo;*/
-        height: var(--navigation-height);
+        /*height: var(--navigation-height);*/
     }
 
 }
