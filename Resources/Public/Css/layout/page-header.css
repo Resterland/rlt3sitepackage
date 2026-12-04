@@ -23,8 +23,8 @@
 .page-header-logo {
     /* grid item of page-header */
     /*grid-area: logo;*/
-    background: var(--warning-color);
-    color: var(--warning-text);
+   /* background: var(--warning-color);
+    color: var(--warning-text);*/
     display: flex;
     height: var(--navigation-height);
     gap: var(--space-1);
@@ -32,7 +32,7 @@
 
     & > a {
         /* sub item of page-header-logo  */
-        background-color: #e74c3c;
+        /*background-color: #e74c3c;*/
         /*flex: 0 1 max-content;*/
         /*flex-grow: 1;*/
         /*flex-shrink: 2;*/
@@ -51,7 +51,7 @@
         text-align: start;
         font-family: var(--font-family-chewy);
         text-shadow: 0.1rem 0.1rem 0.1rem var(--text-shadow-color);
-        background-color: #2ecc71;
+        /*background-color: #2ecc71;*/
         /*flex-grow: 1;
         flex-shrink: 2;
         flex-basis: 3rem;*/
@@ -65,8 +65,8 @@
 }
 .page-header-navi {
     /* grid item of page-header */
-    background: var(--success-color);
-    color: var(--success-text);
+    /*background: var(--success-color);
+    color: var(--success-text);*/
 }
 
 /* Button */
