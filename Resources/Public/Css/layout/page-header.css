@@ -45,7 +45,7 @@
         }
     }
 
-    .sitetitle {
+    &.sitetitle {
         /* sub item of page-header-logo  */
         text-align: start;
         font-family: var(--font-family-chewy);
