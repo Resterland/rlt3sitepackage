@@ -11,10 +11,7 @@
 }
 .page-header {
     display: grid;
-    grid-template:
-    [row1-start] "header header header" 25px [row1-end]
-    [row2-start] "footer footer footer" 25px [row2-end]
-    / auto 50px auto;
+    grid-template-columns:max-content 2fr;
     gap: 0.25rem;
     /*grid-template-areas:
     "logo logo nav"
