@@ -18,9 +18,9 @@ body {
     color: var(--primary-text);
 
     max-width: var(--grid-max-width);
-    padding-inline: var(--grid-gutter);
     margin-inline: auto;
-    gap: var(--grid-gutter);
+    /*padding-inline: var(--grid-gutter);
+    gap: var(--grid-gutter);*/
 }
 h1,h2,h3,h4,h5,h6 {
     padding: 0;
