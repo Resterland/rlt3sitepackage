@@ -4,11 +4,6 @@ video {
     max-width: 100%;
     height: auto;
 }
-.logo {
-    width: calc(var(--step-3) + 0.75rem);
-    margin-right: 0.25rem;
-    vertical-align: middle;
-}
 /* Logo Image */
 /* img.logo {
     width: auto;

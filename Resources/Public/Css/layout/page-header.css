@@ -11,6 +11,7 @@
 }
 .page-header {
     display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
     /*grid-template-areas:
     "logo logo nav"
     "bread bread bread";
@@ -19,6 +20,7 @@
     color: var(--accent-text);
 }
 .page-header-logo {
+    /* grid item of page-header */
     /*grid-area: logo;*/
     background: var(--warning-color);
     color: var(--warning-text);
@@ -28,13 +30,21 @@
     align-items: center;
 }
 .page-header-logo > a {
+    /* sub item of page-header-logo  */
     background-color: #e74c3c;
     /*flex: 0 1 max-content;*/
     /*flex-grow: 1;*/
     /*flex-shrink: 2;*/
     /*flex-basis: 2rem;*/
 }
+.page-header-logo > a > img {
+    /* sub item of page-header-logo > a  */
+    width: calc(var(--step-3) + 0.75rem);
+    margin-right: 0.25rem;
+    vertical-align: middle;
+}
 .sitetitle {
+    /* sub item of page-header-logo  */
     text-align: start;
     font-family: var(--font-family-chewy);
     text-shadow: 0.1rem 0.1rem 0.1rem var(--text-shadow-color);
@@ -45,15 +55,16 @@
     /*flex: 1 1 min-content;*/
 }
 .sitetitle a:link {
+    /* sub item of sitetitle  */
     text-decoration: none;
 }
 .page-header-navi {
-    /*grid-area: nav;*/
+    /* grid item of page-header */
     background: var(--success-color);
     color: var(--success-text);
 }
 .breadcrumb-bar {
-    /*grid-area: bread;*/
+    /* grid item of page-header */
     background: var(--error-color);
     color: var(--error-text);
     display: flex;
