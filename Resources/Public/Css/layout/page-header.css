@@ -12,7 +12,7 @@
 .page-header {
     display: grid;
     grid-template-columns:
-        [first logo-start] max-content [logo-end nav-start]  2fr [nav-end];
+        [first content-start] 1fr [content-end sidebar-start] 300px [lastline];
     gap: 0.25rem;
     /*grid-template-areas:
     "logo logo nav"
