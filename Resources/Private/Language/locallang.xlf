@@ -1,10 +1,12 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<xliff version="1.0">
-    <file source-language="en" datatype="plaintext" original="messages" date="2025-04-12UTC04:19:090" product-name="rlt3sitepackage">
-        <header>
-            <authorName>Roland Fuhrer</authorName>
-            <authorEmail>webmaster@resterland.org</authorEmail>
-        </header>
+<?xml version="1.0" encoding="UTF-8" ?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file
+		source-language="en"
+		datatype="plaintext"
+		original="EXT:rlt3sitepackage/Resources/Private/Language/locallang.xlf"
+		date="2025-04-12UTC04:19:090"
+		product-name="rlt3sitepackage">
+        <header />
         <body>
             <trans-unit id="opensubmenu">
                 <source>Open submenu</source>
