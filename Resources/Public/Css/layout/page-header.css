@@ -1,18 +1,12 @@
 :root {
-    --navigation-height: 5rem;
+    --navigation-height: 2.9rem;
     --menu-button-padding: 0.125rem 0.25rem;
-    --font-line-ui: 1;
-    --grow-1: 1;
-    --shrink-1: 1;
-    --basis-1: 5rem;
-    --grow-2: 1;
-    --shrink-2: 1;
-    --basis-2: 5rem;
+    /*--font-line-ui: 1;*/
 }
 .page-header {
     display: grid;
-    grid-template-columns:max-content 2fr;
-    gap: 0.25rem;
+    grid-template-columns: max-content 2fr;
+    gap: var(--gap);
     /*grid-template-areas:
     "logo logo nav"
     "bread bread bread";
@@ -26,8 +20,8 @@
    /* background: var(--warning-color);
     color: var(--warning-text);*/
     display: flex;
-    /*height: var(--navigation-height);*/
-    gap: var(--space-1);
+    height: var(--navigation-height);
+    gap: var(--gap);
     align-items: center;
 
     & > a {
@@ -116,7 +110,7 @@
     border: none;
     margin: 0;
     font: inherit;
-    line-height: var(--font-line-ui);
+    line-height: var(--fluid-leading-body);
     white-space: nowrap;
     background: transparent;
 
@@ -186,7 +180,7 @@
 /* media queries equal or larger than 62.5rem */
 @media (width > 62.5rem) {
     :root {
-        --navigation-height: 2.9rem;
+        --navigation-height: 4.125rem;
         --menu-button-padding: 0.25rem 0.25rem;    }
     .page-header-logo {
         /*grid-area: logo;*/
@@ -206,7 +200,7 @@
         position: relative;
         display: flex;
         align-items: center;
-        column-gap: 0.25rem;
+        column-gap: var(--gap);
         justify-content: space-between;
     }
 
