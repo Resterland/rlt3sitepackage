@@ -51,7 +51,7 @@
 				<source>Theme</source>
 			</trans-unit>
 			<trans-unit id="scheme-switch.aria_label">
-				<source>Switch between light &amp; dark scheme</source>
+				<source>Switch between light and dark scheme</source>
 			</trans-unit>
 			<trans-unit id="scheme-switch.auto">
 				<source>Auto - Let the OS decide</source>
