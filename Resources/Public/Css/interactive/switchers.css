@@ -54,7 +54,7 @@
     border: 1px solid var(--border--line-color);
     background: var(--error-color);
     color: var(--error-text);
-    width: 5rem;
+    /*width: 5rem;*/
 }
 .scheme-switcher__item > button {
     display: flex;
