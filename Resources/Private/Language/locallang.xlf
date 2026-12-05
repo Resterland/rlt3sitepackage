@@ -4,7 +4,7 @@
 		source-language="en"
 		datatype="plaintext"
 		original="EXT:rlt3sitepackage/Resources/Private/Language/locallang.xlf"
-		date="2025-04-12UTC04:19:090"
+		date="2026-12-05UTC04:19:090"
 		product-name="rlt3sitepackage">
         <header />
         <body>
@@ -47,23 +47,6 @@
             <trans-unit id="scrolltop">
                 <source>Scroll to top</source>
             </trans-unit>
-
-			<!-- scheme-switch -->
-			<trans-unit id="scheme-switch.title">
-				<source>Theme</source>
-			</trans-unit>
-			<trans-unit id="scheme-switch.aria_label">
-				<source>Switch between light and dark scheme</source>
-			</trans-unit>
-			<trans-unit id="scheme-switch.auto">
-				<source>Auto - Let the OS decide</source>
-			</trans-unit>
-			<trans-unit id="scheme-switch.light">
-				<source>Light Scheme</source>
-			</trans-unit>
-			<trans-unit id="scheme-switch.dark">
-				<source>Dark Scheme</source>
-			</trans-unit>
 
             <trans-unit id="cookieconsent.common.header">
                 <source>We use cookies</source>

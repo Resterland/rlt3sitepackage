@@ -1,11 +1,8 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<xliff version="1.0">
-    <file source-language="en" target-language="de" datatype="plaintext" original="messages" date="2017-05-19T09:11:39Z"
+<?xml version="1.0" encoding="UTF-8" ?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="de" datatype="plaintext" original="EXT:rlt3sitepackage/Resources/Private/Language/locallang.xlf" date="2017-05-19T09:11:39Z"
           product-name="rlt3sitepackage">
-        <header>
-            <authorName>Roland Fuhrer</authorName>
-            <authorEmail>webmaster@resterland.org</authorEmail>
-        </header>
+		<header />
         <body>
 			<!-- Placeholders -->
 			<trans-unit id="label.ProjecName" resname="label.ProjecName" approved="yes">
@@ -40,28 +37,6 @@
                 <source>Go straight to the main content</source>
                 <target state="translated">Direkt zum Hauptinhalt</target>
             </trans-unit>
-
-			<!-- scheme-switch -->
-			<trans-unit id="scheme-switch.title">
-				<source>Theme</source>
-				<target state="translated">Thema</target>
-			</trans-unit>
-			<trans-unit id="scheme-switch.aria_label">
-				<source>Switch between light &amp; dark scheme</source>
-				<target state="translated">Wechseln Sie zwischen hellem &amp; dunklem Design</target>
-			</trans-unit>
-			<trans-unit id="scheme-switch.auto">
-				<source>Auto - Let the OS decide</source>
-				<target state="translated">Automatisch – Das Betriebssystem soll entscheiden</target>
-			</trans-unit>
-			<trans-unit id="scheme-switch.light">
-				<source>Light Scheme</source>
-				<target state="translated">Helles Schema</target>
-			</trans-unit>
-			<trans-unit id="scheme-switch.dark">
-				<source>Dark Scheme</source>
-				<target state="translated">Dunkles Schema</target>
-			</trans-unit>
 
             <!-- cookieconsent -->
             <trans-unit id="cookieconsent.common.header">

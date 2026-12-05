@@ -1,11 +1,8 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<xliff version="1.0">
-    <file source-language="en" target-language="ms" datatype="plaintext" original="messages" date="2017-05-19T09:11:39Z"
+<?xml version="1.0" encoding="UTF-8" ?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="ms" datatype="plaintext" original="EXT:rlt3sitepackage/Resources/Private/Language/locallang.xlf" date="2017-05-19T09:11:39Z"
           product-name="rlt3sitepackage">
-        <header>
-            <authorName>Roland Fuhrer</authorName>
-            <authorEmail>webmaster@resterland.org</authorEmail>
-        </header>
+        <header />
         <body>
 
             <trans-unit id="opensubmenu">
@@ -23,28 +20,6 @@
                 <source>Go straight to the main content</source>
                 <target state="translated">Langsung ke konten utama</target>
             </trans-unit>
-
-			<!-- scheme-switch -->
-			<trans-unit id="scheme-switch.title">
-				<source>Theme</source>
-				<target state="translated">Tema</target>
-			</trans-unit>
-			<trans-unit id="scheme-switch.aria_label">
-				<source>Switch color scheme</source>
-				<target state="translated">Ubah tema warna</target>
-			</trans-unit>
-			<trans-unit id="scheme-switch.auto">
-				<source>Auto</source>
-				<target state="translated">oto</target>
-			</trans-unit>
-			<trans-unit id="scheme-switch.light">
-				<source>Light</source>
-				<target state="translated">terang</target>
-			</trans-unit>
-			<trans-unit id="scheme-switch.dark">
-				<source>Dark</source>
-				<target state="translated">gelap</target>
-			</trans-unit>
 
             <!-- cookieconsent -->
             <trans-unit id="cookieconsent.common.header">
