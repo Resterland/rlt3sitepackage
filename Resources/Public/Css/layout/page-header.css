@@ -183,7 +183,7 @@
     }
 }
 
-/* media queries equal or larger than 70rem */
+/* media queries equal or larger than 62.5rem */
 @media (width > 62.5rem) {
     :root {
         --navigation-height: 2.9rem;
@@ -191,6 +191,23 @@
     .page-header-logo {
         /*grid-area: logo;*/
         /*height: var(--navigation-height);*/
+    }
+    /* Popup */
+    .navigation__popup {
+        display: contents;
+    }
+    /* Button */
+    .navigation__button {
+        display: none;
+    }
+    /* Dropdown navbar START */
+    .menu {
+        --menu-button-padding: 0.25rem 0.25rem;
+        position: relative;
+        display: flex;
+        align-items: center;
+        column-gap: 0.25rem;
+        justify-content: space-between;
     }
 
 }
