@@ -71,7 +71,9 @@
     outline-offset: -2px;
     background-color: transparent;
     border: none;
-    float: right;
+    position: absolute;
+    top: var(--gap);
+    right: var(--gap);
 
     &:hover {
         background-color: var(--interactive-color);
