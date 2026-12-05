@@ -184,9 +184,8 @@
     :root {
         --navigation-height: 4.125rem;
         --menu-button-padding: 0.25rem 0.25rem;    }
-    .page-header-logo {
-        /*grid-area: logo;*/
-        /*height: var(--navigation-height);*/
+    .page-header {
+        grid-template-columns: max-content 2fr;
     }
     /* Popup */
     .navigation__popup {
@@ -198,7 +197,6 @@
     }
     /* Dropdown navbar START */
     .menu {
-        --menu-button-padding: 0.25rem 0.25rem;
         position: relative;
         display: flex;
         align-items: center;
