@@ -51,16 +51,16 @@
 				<source>Theme</source>
 			</trans-unit>
 			<trans-unit id="scheme-switch.aria_label">
-				<source>Switch color scheme</source>
+				<source>Switch between light &amp; dark scheme</source>
 			</trans-unit>
 			<trans-unit id="scheme-switch.auto">
-				<source>Auto</source>
+				<source>Auto - Let the OS decide</source>
 			</trans-unit>
 			<trans-unit id="scheme-switch.light">
-				<source>Light</source>
+				<source>Light Scheme</source>
 			</trans-unit>
 			<trans-unit id="scheme-switch.dark">
-				<source>Dark</source>
+				<source>Dark Scheme</source>
 			</trans-unit>
 
             <trans-unit id="cookieconsent.common.header">

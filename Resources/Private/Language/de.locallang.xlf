@@ -47,20 +47,20 @@
 				<target state="translated">Thema</target>
 			</trans-unit>
 			<trans-unit id="scheme-switch.aria_label">
-				<source>Switch color scheme</source>
-				<target state="translated">Wechsle das Farbschema</target>
+				<source>Switch between light &amp; dark scheme</source>
+				<target state="translated">Wechseln Sie zwischen hellem &amp; dunklem Design</target>
 			</trans-unit>
 			<trans-unit id="scheme-switch.auto">
-				<source>Auto</source>
-				<target state="translated">auto</target>
+				<source>Auto - Let the OS decide</source>
+				<target state="translated">Automatisch – Das Betriebssystem soll entscheiden</target>
 			</trans-unit>
 			<trans-unit id="scheme-switch.light">
-				<source>Light</source>
-				<target state="translated">hell</target>
+				<source>Light Scheme</source>
+				<target state="translated">Helles Schema</target>
 			</trans-unit>
 			<trans-unit id="scheme-switch.dark">
-				<source>Dark</source>
-				<target state="translated">dunkel</target>
+				<source>Dark Scheme</source>
+				<target state="translated">Dunkles Schema</target>
 			</trans-unit>
 
             <!-- cookieconsent -->

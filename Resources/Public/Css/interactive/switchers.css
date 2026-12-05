@@ -13,7 +13,7 @@
     padding: var(--menu-button-padding);
     font: inherit;
     font-style: italic;
-    line-height: var(--font-line-ui);
+    line-height: var(--fluid-leading-body);
     white-space: nowrap;
     background: transparent;
 
