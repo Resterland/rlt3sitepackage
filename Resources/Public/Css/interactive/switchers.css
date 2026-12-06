@@ -3,12 +3,6 @@
     position: relative;
     width: 5rem;
 }
-.language-switcher__button {
-    /* Icon */
-        content: "";
-        mask-image: url("../../Icons/icon/languages.svg");
-}
-
 .language-switcher__dropdown,
 .scheme-switcher__dropdown {
     position: absolute;
