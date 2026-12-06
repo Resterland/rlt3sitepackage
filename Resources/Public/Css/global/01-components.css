@@ -7,14 +7,23 @@
 @import "space.css";
 @import "image.css";
 
-/* variables */
+/* basic variables */
 :root {
+    --navigation-height: 2.9rem;
+    --menu-button-padding: 0.125rem 0.25rem;
     --breadcrumbs-bar-height: 2rem;
     --top-banner-height: 3.375rem;
     --sticky-header-height: calc(var(--navigation-height) + var(--breadcrumbs-bar-height));
     --z-index-sticky-header: 100;
     --z-index-sidebar-mobile: 90;
 }
+@media (width > 62.5rem) {
+    :root {
+        --navigation-height: 4.125rem;
+        --menu-button-padding: 0.25rem 0.25rem;
+    }
+}
+
 :root {
     /* Touch Targets */
     --touch-target-minimum: 1.5rem;
