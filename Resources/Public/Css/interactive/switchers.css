@@ -13,30 +13,6 @@
     padding: var(--menu-button-padding);
     font: inherit;
     font-style: italic;
-    line-height: var(--fluid-leading-body);
-    white-space: nowrap;
-    background: transparent;
-
-    &:is([aria-expanded="true"], :hover) {
-        color: var(--interactive-text);
-        background-color: var(--interactive-color);
-    }
-
-    /* Arrow & Icon */
-    &::before,
-    &::after {
-        width: 1.25rem;
-        height: 1.25rem;
-        background-color: currentcolor;
-        mask-size: cover;
-    }
-
-    /* Arrow */
-    &::after {
-        margin-left: auto;
-        content: "";
-        mask-image: url("../../Icons/icon/chevron-down.svg");
-    }
 }
 .language-switcher__button {
     /* Icon */
