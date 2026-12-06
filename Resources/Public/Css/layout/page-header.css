@@ -3,6 +3,12 @@
     --menu-button-padding: 0.125rem 0.25rem;
     /*--font-line-ui: 1;*/
 }
+@media (width > 62.5rem) {
+    :root {
+        --navigation-height: 4.125rem;
+        --menu-button-padding: 0.25rem 0.25rem;
+    }
+}
 .page-header {
     display: grid;
     grid-template-columns: max-content 2fr;
@@ -181,9 +187,6 @@
 
 /* media queries equal or larger than 62.5rem */
 @media (width > 62.5rem) {
-    :root {
-        --navigation-height: 4.125rem;
-        --menu-button-padding: 0.25rem 0.25rem;    }
     .page-header {
         grid-template-columns: max-content 2fr;
     }
