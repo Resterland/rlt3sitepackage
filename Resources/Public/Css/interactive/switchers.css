@@ -6,13 +6,14 @@
 
 .language-switcher__button,
 .scheme-switcher__button {
-    display: flex;
-    align-items: center;
-    border: none;
-    margin: 0;
-    padding: var(--menu-button-padding);
-    font: inherit;
     font-style: italic;
+
+    /* Arrow */
+    &::after {
+        margin-left: auto;
+        content: "";
+        mask-image: url("../../Icons/icon/chevron-down.svg");
+    }
 }
 .language-switcher__button {
     /* Icon */

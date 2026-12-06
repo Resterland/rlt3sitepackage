@@ -99,6 +99,8 @@
 }
 /* Dropdown navbar START */
 /* Tab Button */
+.language-switcher__button,
+.scheme-switcher__button,
 .menu__tab-button {
     display: flex;
     align-items: center;
