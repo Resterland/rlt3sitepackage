@@ -95,13 +95,13 @@
 .menu__tab-button {
     display: flex;
     align-items: center;
-    padding: var(--menu-button-padding);
-    border: none;
+   /* padding: var(--menu-button-padding);
+    border: none;*/
     margin: 0;
     font: inherit;
-    line-height: var(--fluid-leading-body);
+    /*line-height: var(--fluid-leading-body);*/
     white-space: nowrap;
-    background: transparent;
+    /*background: transparent;*/
 
     &:is([aria-expanded="true"], :hover) {
         color: var(--interactive-text);

@@ -1,5 +1,6 @@
 footer {
     display: grid;
+    padding: 0 var(--gap);
 }
 .footer-menu {
     padding: 0.5em 0;
