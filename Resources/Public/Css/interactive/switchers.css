@@ -3,11 +3,6 @@
     position: relative;
     width: var(--space-m-l);
 }
-.scheme-switcher__button,
-.language-switcher__button {
-    background: aqua;
-    color: magenta;
-}
 .language-switcher__dropdown,
 .scheme-switcher__dropdown {
     position: absolute;
@@ -16,21 +11,6 @@
     border: 1px solid var(--border--line-color);
     background: var(--accent-color);
     color: inherit;
-}
-.scheme-switcher__item > button {
-    display: flex;
-    padding: 0.125rem;
-    margin: 0;
-    cursor: pointer;
-    background-color: aqua;
-    border: solid;
-    &:hover {
-        background-color: var(--interactive-color);
-        color: var(--interactive-text);
-    }
-    &> svg {
-        margin-right: 0.25rem;
-    }
 }
 
 .language-switcher__list,

@@ -51,36 +51,6 @@
 }
 
 /* Button */
-.navigation__button {
-    padding: 0.7rem;
-    margin: 0;
-    cursor: pointer;
-    outline-offset: -2px;
-    background-color: transparent;
-    border: none;
-    position: absolute;
-    top: var(--gap);
-    right: var(--gap);
-
-    &:hover {
-        background-color: var(--interactive-color);
-        color: var(--interactive-text);
-    }
-    &::before {
-        display: block;
-        width: 1.5rem;
-        height: 1.5rem;
-        content: "";
-        background-color: currentcolor;
-        mask-size: cover;
-    }
-    &[aria-expanded="true"]::before {
-        mask-image: url("../../Icons/icon/cancel.svg");
-    }
-    &[aria-expanded="false"]::before {
-        mask-image: url("../../Icons/icon/menu.svg");
-    }
-}
 /* Popup */
 .navigation__popup {
     display: none;
@@ -93,22 +63,22 @@
 /* Dropdown navbar START */
 /* Tab Button */
 .menu__tab-button {
-    display: flex;
+   /* display: flex;
     align-items: center;
-   /* padding: var(--menu-button-padding);
-    border: none;*/
+   !* padding: var(--menu-button-padding);
+    border: none;*!
     margin: 0;
     font: inherit;
-    /*line-height: var(--fluid-leading-body);*/
+    !*line-height: var(--fluid-leading-body);*!
     white-space: nowrap;
-    /*background: transparent;*/
+    !*background: transparent;*!
 
     &:is([aria-expanded="true"], :hover) {
         color: var(--interactive-text);
         background-color: var(--interactive-color);
     }
 
-    /* Arrow & Icon */
+    !* Arrow & Icon *!
     &::before,
     &::after {
         width: 1.25rem;
@@ -117,7 +87,7 @@
         mask-size: cover;
     }
 
-    /* Arrow */
+    !* Arrow *!
     &::after {
         margin-left: auto;
         content: "";
@@ -125,7 +95,7 @@
     }
     &[aria-expanded="true"]::after {
         scale: -1;
-    }
+    }*/
 }
 /* Label */
 .menu__tab-label {
