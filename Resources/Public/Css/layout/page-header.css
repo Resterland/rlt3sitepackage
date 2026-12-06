@@ -2,8 +2,8 @@
     display: grid;
     gap: var(--gap);
     padding: 0 var(--gap);
-    background: var(--accent-color);
-    color: var(--accent-text);
+    background: var(--neutral-color);
+    color: contrast-color(var(--neutral-color));
 }
 .page-header-logo {
     display: flex;
@@ -110,7 +110,7 @@
     display: block;
     height: 1px;
     content: "";
-    background-color: var(--error-color);
+    /*background: var(--error-color);*/
 }
 .breadcrumb-bar {
     grid-column: 1 / -1;

@@ -1,7 +1,7 @@
 main {
     padding: 0.5rem 0.75rem;
-    background: var(--primary-color);
-    color: var(--primary-text);
+    background: contrast-color(var(--primary-color));
+    color: var(--primary-color);
 }
 article {
     font-family: var(--font-family-serif);
@@ -13,10 +13,12 @@ article {
 .aside-left {
     border-right: 1px solid var(--border--line-color);
     background: var(--info-color);
+    color: contrast-color(var(--info-color));
 }
 .aside-right {
     border-left: 1px solid var(--border--line-color);
     background: var(--success-color);
+    color: contrast-color(var(--success-color));
 }
 /* media queries equal or larger than 62.5rem */
 @media (width > 62.49rem) {

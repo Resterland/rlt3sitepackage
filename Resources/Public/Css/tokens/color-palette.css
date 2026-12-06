@@ -9,10 +9,10 @@
 
 :root {
     /* Primitive Colors */
-    --primary-color: light-dark(var(--rl-001), var(--rl-101));
+    --primary-color: light-dark(var(--rl-001), var(--evergreen));
     --primary-text: light-dark(var(--rl-101),  var(--rl-001));
 
-    --accent-color: light-dark(var(--rl-107), var(--rl-101));
+    --accent-color: light-dark(var(--lime), var(--olive));
     --accent-text: light-dark(var(--rl-101),  var(--rl-107));
 
     --neutral-color: light-dark(var(--rl-white), var(--black));

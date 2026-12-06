@@ -1,6 +1,6 @@
 a:link {
     text-decoration: underline;
-    color: var(--interactive-text);
+    color: contrast-color(var(--interactive-color));
 }
 /*
 
@@ -18,8 +18,7 @@ a:hover,
 [aria-expanded="true"]
 {
     text-decoration: none;
-    background: var(--interactive-text);
-    color: var(--interactive-color);
+    background: var(--interactive-color);
 }
 
 a:active,
@@ -29,8 +28,8 @@ a:active,
 .active,
 .current {
     text-decoration: none;
-    color: var(--interactive-text);
-    background-color: var(--interactive-color);
+    color: contrast-color(var(--interactive-text));
+    background: var(--interactive-color);
     a:hover {
         text-decoration: none;
     }

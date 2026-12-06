@@ -15,7 +15,7 @@ body {
     margin: auto;
     font-family: var(--font-family-sans);
     background: var(--primary-color);
-    color: var(--primary-text);
+    color: contrast-color(var(--primary-color));
 
     max-width: var(--grid-max-width);
     margin-inline: auto;
