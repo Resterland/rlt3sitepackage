@@ -150,13 +150,12 @@
     background-color: var(--error-color);
 }
 .breadcrumb-bar {
-    /* grid item of page-header */
-    /*background: var(--error-color);
-    color: var(--error-text);*/
     grid-column: 1 / -1;
     display: flex;
     justify-content: end;
     align-items: center;
+    gap: var(--gap);
+    padding: 0 var(--gap);
     .breadcrumb {
         display: flex;
         list-style: none;
