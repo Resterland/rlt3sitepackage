@@ -1,6 +1,5 @@
 .page-header {
     display: grid;
-    grid-template-columns: max-content 2fr;
     gap: var(--gap);
     /*grid-template-areas:
     "logo logo nav"
