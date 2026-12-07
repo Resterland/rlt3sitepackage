@@ -1,7 +1,5 @@
 main {
     padding: 0.5rem 0.75rem;
-    background: contrast-color(var(--primary-color));
-    color: contrast-color(var(--neutral-text));
 
     /*&a:hover,
     [aria-expanded="true"]
@@ -9,9 +7,6 @@ main {
         background: var(--interactive-color);
         color: var(--interactive-text);
     }*/
-}
-main a {
-    color: contrast-color(var(--interactive-text));
 }
 article {
     font-family: var(--font-family-serif);
