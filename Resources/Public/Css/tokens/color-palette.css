@@ -34,8 +34,8 @@
     --interactive-color: light-dark(
         oklch(from var(--white)
         calc(l - 0.43)
-        calc(c + var(--c-085))
-        calc(h + 248)
+        calc(c + var(--c-295))
+        calc(h + 264)
         ),
         oklch(from var(--white)
         calc(l - 0.05)
