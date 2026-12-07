@@ -2,7 +2,7 @@ main {
     padding: 0.5rem 0.75rem;
     background: contrast-color(var(--primary-color));
     color: contrast-color(var(--neutral-text));
-    & > a {
+    > a {
         color: contrast-color(var(--interactive-text));
     }
     /*&a:hover,
