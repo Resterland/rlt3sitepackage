@@ -15,7 +15,7 @@ body {
     margin: auto;
     font-family: var(--font-family-sans);
     background: var(--primary-color);
-    color: var(--neutral-text);
+    color: contrast-color(var(--primary-color));
 
     max-width: var(--grid-max-width);
     margin-inline: auto;
@@ -41,7 +41,7 @@ p {
 }
 a {
     text-decoration: underline;
-    color: var(--interactive-text);
+    color: var(--interactive-color);
 }
 code {
     font-family: var(--font-family-monospace);

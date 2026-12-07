@@ -53,7 +53,7 @@
         - dark text
     */
     --rl-white:oklch(0.95 0 0);  /* #eeeeee */
-    --rl-001: oklch(0.93 0.05 95); /* #f2e8c3 */
+    --rl-001: oklch(0.93 0.025 95); /* #f2e8c3 */
     --rl-002: oklch(0.94 0.11 140); /* #c4feb7 */
     --rl-003: oklch(0.83 0.05 220); /* #a4d0de */
     --rl-004: oklch(0.8 0.05 80); /* #cfbb9a */

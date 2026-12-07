@@ -9,7 +9,18 @@
 
 :root {
     /* Primitive Colors */
-    --primary-color: light-dark(var(--rl-001), var(--rl-101));
+    --primary-color: light-dark(
+        oklch(from var(--white)
+        calc(l - 0.05)
+        calc(c + var(--c-025))
+        calc(h + 94)
+        ),
+        oklch(from var(--white)
+        calc(l - 0.83)
+        calc(c + var(--c-025))
+        calc(h + 94)
+        )
+    );
     --primary-text: light-dark(var(--rl-101),  var(--rl-white));
 
     --secundary-color: light-dark(var(--rl-004), var(--nightbordeau));
@@ -20,7 +31,18 @@
     --neutral-color: light-dark(var(--rl-white), var(--rl-black));
     --neutral-text: light-dark(var(--rl-black),  var(--rl-white));
 
-    --interactive-color: light-dark(var(--rl-003), var(--rl-103));
+    --interactive-color: light-dark(
+        oklch(from var(--white)
+        calc(l - 0.42)
+        calc(c + var(--c-155))
+        calc(h + 248)
+        ),
+        oklch(from var(--white)
+        calc(l - 0.05)
+        calc(c + var(--c-025))
+        calc(h + 248)
+        )
+    );
     --interactive-text: light-dark(var(--blue),  var(--rl-003));
 
     --success-color:light-dark(var(--rl-002), var(--rl-102));
