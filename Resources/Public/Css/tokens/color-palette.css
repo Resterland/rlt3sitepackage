@@ -21,7 +21,7 @@
     --neutral-text: light-dark(var(--rl-black),  var(--rl-white));
 
     --interactive-color: light-dark(var(--rl-003), var(--rl-103));
-    --interactive-text: light-dark(var(--rl-103),  var(--rl-003));
+    --interactive-text: light-dark(var(--blue),  var(--rl-003));
 
     --success-color:light-dark(var(--rl-002), var(--rl-102));
     --success-text:light-dark(var(--rl-102), var(--rl-002));

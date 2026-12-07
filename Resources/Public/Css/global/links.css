@@ -1,7 +1,7 @@
-a:link {
+/*a:link {
     text-decoration: underline;
     color: var(--interactive-text);
-}
+}*/
 /*
 
 a:visited {
@@ -18,8 +18,8 @@ a:hover,
 [aria-expanded="true"]
 {
     text-decoration: none;
-    background: contrast-color(var(--interactive-color));
-    color: contrast-color(var(--interactive-text));
+   /* background: contrast-color(var(--interactive-color));
+    color: contrast-color(var(--interactive-text));*/
 }
 
 a:active,

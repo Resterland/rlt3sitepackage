@@ -2,6 +2,7 @@ main {
     padding: 0.5rem 0.75rem;
     background: contrast-color(var(--primary-color));
     color: contrast-color(var(--neutral-text));
+    /*
     &a:link {
         color: contrast-color(var(--interactive-text));
     }
@@ -10,7 +11,7 @@ main {
     {
         background: var(--interactive-color);
         color: var(--interactive-text);
-    }
+    }*/
 }
 article {
     font-family: var(--font-family-serif);
