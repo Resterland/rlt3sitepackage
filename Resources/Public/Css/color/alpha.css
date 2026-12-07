@@ -1,4 +1,6 @@
 :root {
+    --black-alpha-15: oklch(0 0 0 / 0.15);
+    --black-alpha-75: oklch(0 0 0 / 0.75);
     /* alpha variables */
     --a-10: 0.1;
     --a-15: 0.15;

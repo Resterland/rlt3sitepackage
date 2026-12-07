@@ -2,8 +2,7 @@
     display: grid;
     gap: var(--gap);
     padding: 0 var(--gap);
-    background: var(--neutral-color);
-    color: contrast-color(var(--neutral-color));
+    background: var(--secundary-color);
 }
 .page-header-logo {
     display: flex;

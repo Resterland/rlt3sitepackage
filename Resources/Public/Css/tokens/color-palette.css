@@ -1,22 +1,24 @@
-@import "../color/colors.css";
+/*@import "../color/colors.css";
 @import "../color/lightness.css";
 @import "../color/chroma.css";
 @import "../color/hue.css";
-@import "../color/alpha.css";
+@import "../color/alpha.css";*/
 @import "../color/light.css";
 @import "../color/dark.css";
 @import "components.css";
 
 :root {
     /* Primitive Colors */
-    --primary-color: light-dark(var(--rl-001), var(--evergreen));
-    --primary-text: light-dark(var(--rl-101),  var(--rl-001));
+    --primary-color: light-dark(var(--rl-001), var(--rl-101));
+    --primary-text: light-dark(var(--rl-101),  var(--rl-white));
 
-    --accent-color: light-dark(var(--lime), var(--olive));
-    --accent-text: light-dark(var(--rl-101),  var(--rl-107));
+    --secundary-color: light-dark(var(--rl-004), var(--nightbordeau));
 
-    --neutral-color: light-dark(var(--rl-white), var(--black));
-    --neutral-text: light-dark(var(--black),  var(--rl-white));
+    --accent-color: light-dark(var(--rl-007), var(--purple));
+    --accent-text: light-dark(var(--purple),  var(--rl-007));
+
+    --neutral-color: light-dark(var(--rl-white), var(--rl-black));
+    --neutral-text: light-dark(var(--rl-black),  var(--rl-white));
 
     --interactive-color: light-dark(var(--rl-003), var(--rl-103));
     --interactive-text: light-dark(var(--rl-103),  var(--rl-003));
