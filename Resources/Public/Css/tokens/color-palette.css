@@ -23,7 +23,18 @@
     );
     --primary-text: light-dark(var(--rl-101),  var(--rl-white));
 
-    --secundary-color: light-dark(var(--rl-004), var(--nightbordeau));
+    --secundary-color: light-dark(
+        oklch(from var(--white)
+        calc(l - 0.15)
+        calc(c + var(--c-025))
+        calc(h + 94)
+        ),
+        oklch(from var(--white)
+        calc(l - 0.71)
+        calc(c + var(--c-010))
+        calc(h + 25)
+        )
+    );
 
     --accent-color: light-dark(var(--rl-007), var(--purple));
     --accent-text: light-dark(var(--purple),  var(--rl-007));
