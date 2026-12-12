@@ -1,7 +1,7 @@
 /*@import "../color/colors.css";
 @import "../color/lightness.css";
-@import "../color/hue.css";
 @import "../color/alpha.css";*/
+@import "../color/hue.css";
 @import "../color/chroma.css";
 @import "../color/light.css";
 @import "../color/dark.css";
@@ -13,21 +13,23 @@
         oklch(from var(--white)
         calc(l - 0.05)
         calc(c + var(--c-025))
-        calc(h + 94)
+        calc(h + var(--h-94))
         ),
         oklch(from var(--white)
         calc(l - 0.83)
         calc(c + var(--c-025))
-        calc(h + 94)
+        calc(h + var(--h-94))
         )
     );
+    /*
     --primary-text: light-dark(var(--rl-101),  var(--rl-white));
+    */
 
     --secundary-color: light-dark(
         oklch(from var(--white)
         calc(l - 0.07)
         calc(c + var(--c-025))
-        calc(h + 94)
+        calc(h + var(--h-94))
         ),
         oklch(from var(--white)
         calc(l - 0.71)
@@ -36,11 +38,21 @@
         )
     );
 
-    --accent-color: light-dark(var(--rl-007), var(--purple));
-    --accent-text: light-dark(var(--purple),  var(--rl-007));
+    --accent-color: light-dark(
+        oklch(from var(--white)
+        calc(l - 0.07)
+        calc(c + var(--c-025))
+        calc(h + var(--h-328))
+        ),
+        oklch(from var(--white)
+        calc(l - 0.71)
+        calc(c + var(--c-010))
+        calc(h + var(--h-328))
+        )
+    );
 
-    --neutral-color: light-dark(var(--rl-white), var(--rl-black));
-    --neutral-text: light-dark(var(--rl-black),  var(--rl-white));
+   /* --accent-color: light-dark(var(--rl-007), var(--purple));
+    --accent-text: light-dark(var(--purple),  var(--rl-007));*/
 
     --interactive-color: light-dark(
         oklch(from var(--white)
@@ -54,7 +66,11 @@
         calc(h + 248)
         )
     );
+    /*
     --interactive-text: light-dark(var(--blue),  var(--rl-003));
+
+    --neutral-color: light-dark(var(--rl-white), var(--rl-black));
+    --neutral-text: light-dark(var(--rl-black),  var(--rl-white));
 
     --success-color:light-dark(var(--rl-002), var(--rl-102));
     --success-text:light-dark(var(--rl-102), var(--rl-002));
@@ -67,4 +83,6 @@
 
     --info-color: light-dark(var(--rl-006), var(--rl-106));
     --info-text: light-dark(var(--rl-106),  var(--rl-006));
+
+     */
 }
