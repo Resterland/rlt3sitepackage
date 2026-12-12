@@ -1,7 +1,7 @@
-/*a:link {
+a {
     text-decoration: underline;
-    color: var(--interactive-text);
-}*/
+    color: contrast-color(var(--interactive-color));
+}
 /*
 
 a:visited {

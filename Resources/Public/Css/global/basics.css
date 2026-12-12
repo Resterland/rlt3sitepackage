@@ -39,10 +39,6 @@ p {
     line-height: var(--fluid-leading-body);
     font-size: var(--step-0);
 }
-a {
-    text-decoration: underline;
-    color: var(--interactive-color);
-}
 code {
     font-family: var(--font-family-monospace);
 }

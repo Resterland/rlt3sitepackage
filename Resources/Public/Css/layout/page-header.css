@@ -2,7 +2,9 @@
     display: grid;
     gap: var(--gap);
     padding: 0 var(--gap);
-    background: var(--secundary-color);
+    background: var(--secundary-color);;
+    color: contrast-color(var(--secundary-color));
+
 }
 .page-header-logo {
     display: flex;
