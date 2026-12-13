@@ -21,9 +21,6 @@
         calc(h + var(--h-94))
         )
     );
-    /*
-    --primary-text: light-dark(var(--rl-101),  var(--rl-white));
-    */
 
     --secundary-color: light-dark(
         oklch(from var(--white)
@@ -51,9 +48,6 @@
         )
     );
 
-   /* --accent-color: light-dark(var(--rl-007), var(--purple));
-    --accent-text: light-dark(var(--purple),  var(--rl-007));*/
-
     --interactive-color: light-dark(
         oklch(from var(--white)
         calc(l - 0.43)
@@ -66,7 +60,76 @@
         calc(h + 248)
         )
     );
+
+    --neutral-color: light-dark(
+        oklch(from var(--white)
+        calc(l - 0.05)
+        c h
+        ),
+        oklch(from var(--white)
+        calc(l - 0.65)
+        c h
+        )
+    );
+
+    --info-color: light-dark(
+        oklch(from var(--white)
+        calc(l - 0.09)
+        calc(c + var(--c-100))
+        calc(h + var(--h-175))
+        ),
+        oklch(from var(--white)
+        calc(l - 0.45)
+        calc(c + var(--c-100))
+        calc(h + var(--h-175))
+        )
+    );
+
+    --success-color: light-dark(
+        oklch(from var(--white)
+        calc(l - 0.15)
+        calc(c + var(--c-100))
+        calc(h + var(--h-172))
+        ),
+        oklch(from var(--white)
+        calc(l - 0.4)
+        calc(c + var(--c-100))
+        calc(h + var(--h-172))
+        )
+    );
+
+    --warning-color: light-dark(
+        oklch(from var(--white)
+        calc(l - 0.22)
+        calc(c + var(--c-150))
+        calc(h + var(--h-60))
+        ),
+        oklch(from var(--white)
+        calc(l - 0.35)
+        calc(c + var(--c-150))
+        calc(h + var(--h-60))
+        )
+    );
+
+    --error-color: light-dark(
+        oklch(from var(--white)
+        calc(l - 0.32)
+        calc(c + var(--c-200))
+        calc(h + var(--h-28))
+        ),
+        oklch(from var(--white)
+        calc(l - 0.45)
+        calc(c + var(--c-200))
+        calc(h + var(--h-28))
+        )
+    );
+
     /*
+    --primary-text: light-dark(var(--rl-101),  var(--rl-white));
+
+     --accent-color: light-dark(var(--rl-007), var(--purple));
+     --accent-text: light-dark(var(--purple),  var(--rl-007));
+
     --interactive-text: light-dark(var(--blue),  var(--rl-003));
 
     --neutral-color: light-dark(var(--rl-white), var(--rl-black));

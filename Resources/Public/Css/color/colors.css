@@ -20,7 +20,6 @@
       - a is opacity (Deckkraft)
           (0-1 or 0-100%)
 */
-/* Black - White - Greyscale */
 :root {
     --0a0700: oklch(0.13 0.025 94);
     --957700: oklch(0.58 0.155 94);

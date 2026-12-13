@@ -1,6 +1,8 @@
 footer {
     display: grid;
     padding: 0 var(--gap);
+    background: var(--info-color);
+    color: contrast-color(var(--info-color));
 }
 .footer-menu {
     padding: 0.5em 0;

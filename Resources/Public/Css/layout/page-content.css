@@ -1,5 +1,5 @@
 main {
-    padding: 0.5rem 0.75rem;
+    /*padding: 0.5rem 0.75rem;*/
 
     /*&a:hover,
     [aria-expanded="true"]
@@ -13,15 +13,7 @@ article {
 }
 .aside-left,
 .aside-right {
-    padding: 0.5rem 0.75rem;
-}
-.aside-left {
-    border-right: 1px solid var(--border--line-color);
-    background: var(--info-color);
-    color: contrast-color(var(--info-color));
-}
-.aside-right {
-    border-left: 1px solid var(--border--line-color);
+    /*padding: 0.5rem 0.75rem;*/
     background: var(--success-color);
     color: contrast-color(var(--success-color));
 }
@@ -35,5 +27,11 @@ article {
     }
     .page-content > main {
         flex-grow: 3;
+    }
+    .aside-left {
+        border-right: 1px solid var(--neutral-color);
+    }
+    .aside-right {
+        border-left: 1px solid var(--neutral-color);
     }
 }
