@@ -119,6 +119,8 @@
     justify-content: end;
     align-items: center;
     gap: var(--gap);
+    background: var(--error-color);
+    color: contrast-color(var(--error-color));
     .breadcrumb {
         display: flex;
         list-style: none;

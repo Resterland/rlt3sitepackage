@@ -24,14 +24,14 @@
 
     --secundary-color: light-dark(
         oklch(from var(--white)
-        calc(l - 0.07)
-        calc(c + var(--c-025))
-        calc(h + var(--h-94))
+        calc(l - 0.9)
+        calc(c + var(--c-085))
+        calc(h + var(--h-80))
         ),
         oklch(from var(--white)
-        calc(l - 0.71)
-        calc(c + var(--c-010))
-        calc(h + 25)
+        calc(l - 0.55)
+        calc(c + var(--c-085))
+        calc(h + var(--h-80))
         )
     );
 
