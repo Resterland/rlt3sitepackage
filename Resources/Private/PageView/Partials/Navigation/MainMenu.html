@@ -4,7 +4,6 @@
 >
 <button class="navigation__button" type="button" aria-expanded="false" aria-controls="navigation__popup" aria-label="Toggle navigation"></button>
 <div class="navigation__popup" id="navigation__popup">
-    <div class="navigation__menu">
         <nav class="menu">
             <f:for each="{mainMenu}" as="menuItem">
                 <div class="menu__tab" data-section="{menuItem.title}">
@@ -94,7 +93,6 @@
                 </div>
             </f:for>
         </nav>
-    </div>
     <f:if condition="{settings.solr.search.enable}">
         <f:render partial="Structure/Search" arguments="{_all}"/>
     </f:if>
