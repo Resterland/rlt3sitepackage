@@ -9,7 +9,7 @@ plugin.tx_solr {
   }
 
   search {
-    targetPage = 0
+    targetPage = 30
     results {
       resultsPerPage = 10
     }
