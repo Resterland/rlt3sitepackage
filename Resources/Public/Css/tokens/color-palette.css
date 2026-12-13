@@ -87,14 +87,14 @@
 
     --success-color: light-dark(
         oklch(from var(--white)
-        calc(l - 0.15)
-        calc(c + var(--c-100))
-        calc(h + var(--h-172))
+        calc(l - 0.1)
+        calc(c + var(--c-150))
+        calc(h + var(--h-142))
         ),
         oklch(from var(--white)
-        calc(l - 0.4)
-        calc(c + var(--c-100))
-        calc(h + var(--h-172))
+        calc(l - 0.55)
+        calc(c + var(--c-150))
+        calc(h + var(--h-142))
         )
     );
 
