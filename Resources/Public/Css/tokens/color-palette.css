@@ -24,7 +24,7 @@
 
     --secundary-color: light-dark(
         oklch(from var(--white)
-        calc(l - 0.9)
+        calc(l - 0.1)
         calc(c + var(--c-085))
         calc(h + var(--h-80))
         ),
