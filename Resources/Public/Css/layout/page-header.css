@@ -1,7 +1,7 @@
 .page-header {
     display: grid;
-    gap: var(--gap);
-    padding: 0 var(--gap);
+    /*gap: var(--gap);
+    padding: 0 var(--gap);*/
     background: var(--secundary-color);;
     color: contrast-color(var(--secundary-color));
 
@@ -11,6 +11,8 @@
     height: var(--navigation-height);
     gap: var(--gap);
     align-items: center;
+    /*background: var(--accent-color);
+    color: contrast-color(var(--accent-color));*/
 
     & > a {
         /* sub item of page-header-logo  */
@@ -46,9 +48,12 @@
     }
 }
 .page-header-navi {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
     /* grid item of page-header */
     /*background: var(--success-color);
-    color: var(--success-text);*/
+    color: contrast-color(var(--success-color));*/
 }
 
 /* Button */
