@@ -48,12 +48,10 @@
     }
 }
 .page-header-navi {
-    padding: 0.5em 0;
-    display: flex;
-    flex-wrap: wrap;
+    /* display: flex;
+    align-items: center;
     justify-content: space-around;
-    font-size: smaller;
-    /* grid item of page-header */
+     grid item of page-header */
     /*background: var(--success-color);
     color: contrast-color(var(--success-color));*/
 }
@@ -155,15 +153,15 @@
     }
     /* Button */
     .navigation__button {
-        display: none;
+        /*display: none;*/
     }
     /* Dropdown navbar START */
     .menu {
-        position: relative;
+        /*position: relative;
         display: flex;
         align-items: center;
         column-gap: var(--gap);
-        justify-content: space-between;
+        justify-content: space-between;*/
     }
 
 }
