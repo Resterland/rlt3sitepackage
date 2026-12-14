@@ -48,7 +48,8 @@
     }
 }
 .page-header-navi {
-    /* display: flex;
+    display: flex;
+    /*
     align-items: center;
     justify-content: space-around;
      grid item of page-header */
@@ -96,9 +97,6 @@
 }
 .page-header-navi[data-open="true"] .navigation__popup {
     display: block;
-}
-.navigation__bar {
-    display:flex;
 }
 /* Dropdown navbar START */
 /* Tab Button */
