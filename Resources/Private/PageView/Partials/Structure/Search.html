@@ -7,17 +7,12 @@
         <f:cObject typoscriptObjectPath="lib.searchbox" />
     </div>
     <f:else>
-        <form class="search-form" action="/search" method="get" role="search">
-            <label for="search-input" class="sr-only">Suchen</label>
-            <input
-                id="search-input"
-                type="search"
-                name="q"
-                placeholder="Suchbegriff eingeben..."
-                required
-            />
-            <button type="submit">Suchen</button>
-        </form>
+        <label for="suche">Suchbegriff eingeben</label>
+        <input
+            type="search"
+            id="suche"
+            placeholder="Suche…"
+        >
     </f:else>
 </f:if>
 </html>
