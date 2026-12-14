@@ -3,7 +3,7 @@
   gap: var(--gap);
    padding: 0 var(--gap);*/
     display: grid;
-    background: var(--secundary-color);;
+    background: var(--secundary-color);
     color: contrast-color(var(--secundary-color));
 
 }
@@ -158,6 +158,9 @@
     z-index: 1; /* prevents menu foldout to be drawn below language chooser */
 
     margin-top: 5rem;
+
+    /*background: var(--secundary-color);*/
+    background: inherit;
 }
 /* Title */
 .menu__panel-title::after {
