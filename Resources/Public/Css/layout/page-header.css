@@ -9,12 +9,15 @@
 }
 .page-header-bar {
     display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 .page-header-logo {
     display: flex;
     height: var(--navigation-height);
     gap: var(--gap);
     align-items: center;
+    padding: 0 0.5rem;
     /*background: var(--accent-color);
     color: contrast-color(var(--accent-color));*/
 
@@ -29,7 +32,6 @@
         & > img {
             /* sub item of page-header-logo > a  */
             width: calc(var(--step-3) + 0.75rem);
-            margin: 0 0.25rem;
             vertical-align: middle;
         }
     }
