@@ -157,7 +157,7 @@
     left: 0;
     z-index: 1; /* prevents menu foldout to be drawn below language chooser */
 
-    margin-top: 0;
+    margin-top: 5rem;
 }
 /* Title */
 .menu__panel-title::after {
