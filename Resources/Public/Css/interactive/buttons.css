@@ -1,5 +1,5 @@
 button {
     cursor: pointer;
-    background: var(--accent-color);;
-    color: contrast-color(var(--accent-color));
+    background: var(--interactive-color);
+    color: contrast-color(var(--interactive-color));
 }
