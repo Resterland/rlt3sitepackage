@@ -109,8 +109,8 @@
 .menu__tab-button {
     display: flex;
     align-items: center;
-    margin: 0.25rem 0.5rem;
-    padding: 0 0.5rem;
+    margin: 0.25rem;
+    padding: 0.25rem;
     font: inherit;
     white-space: nowrap;
     gap: var(--gap);
@@ -149,6 +149,15 @@
 }
 .menu__tab-label[data-type="short"] {
     display: none;
+}
+/* Panel */
+.menu__panel {
+    position: absolute;
+    right: 0;
+    left: 0;
+    z-index: 1; /* prevents menu foldout to be drawn below language chooser */
+
+    margin-top: 0;
 }
 /* Title */
 .menu__panel-title::after {
