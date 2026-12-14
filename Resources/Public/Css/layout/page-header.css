@@ -174,8 +174,8 @@
     justify-content: end;
     align-items: center;
     padding: 0 0.5rem;
-    background: var(--error-color);
-    color: contrast-color(var(--error-color));
+    /*background: var(--error-color);
+    color: contrast-color(var(--error-color));*/
     .breadcrumb {
         display: flex;
         list-style: none;

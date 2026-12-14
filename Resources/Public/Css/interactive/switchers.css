@@ -8,7 +8,7 @@
     position: absolute;
     padding: 0 0.5rem;
     z-index: 50;
-    background: var(--error-color);
+    background: var(--secundary-color);
 }
 
 .language-switcher__list,
