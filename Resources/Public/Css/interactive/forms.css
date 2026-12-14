@@ -20,4 +20,5 @@ form {
 }
 .search-form {
     background: var(--accent-color);
+    color: contrast-color(var(--accent-color));
 }

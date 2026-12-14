@@ -190,12 +190,12 @@
         /*display: none;*/
     }
     /* Dropdown navbar START */
-    .menu {
-        /*position: relative;
+    .header-nav {
+        position: relative;
         display: flex;
         align-items: center;
         column-gap: var(--gap);
-        justify-content: space-between;*/
+        justify-content: space-between;
     }
 
 }
