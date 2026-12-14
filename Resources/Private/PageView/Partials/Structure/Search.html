@@ -2,8 +2,21 @@
     xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
     data-namespace-typo3-fluid="true"
 >
+<!--
 <div class="navigation__search">
     <f:cObject typoscriptObjectPath="lib.searchbox" />
 </div>
+-->
+<form class="search-form" action="/search" method="get" role="search">
+    <label for="search-input" class="sr-only">Suchen</label>
+    <input
+        id="search-input"
+        type="search"
+        name="q"
+        placeholder="Suchbegriff eingeben..."
+        required
+    />
+    <button type="submit">Suchen</button>
+</form>
 
 </html>
