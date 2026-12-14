@@ -5,17 +5,20 @@
 <header class="page-header">
     <f:comment><!-- <h2>Data in variable headerMenu</h2>
     <f:debug inline="true">{headerMenu}</f:debug>--></f:comment>
-    <div class="page-header-logo">
-        <f:if condition="{settings.header.logo.enable}">
-            <f:render
-                partial="Structure/Logo"
-                arguments="{_all}"/>
-        </f:if>
-        <h1 class="sitetitle">
-            <f:link.page pageUid="{site.rootPageId}">
-                {site.configuration.websiteTitle}
-            </f:link.page>
-        </h1>
+    <div class="page-header-bar">
+        <div class="page-header-logo">
+            <f:if condition="{settings.header.logo.enable}">
+                <f:render
+                    partial="Structure/Logo"
+                    arguments="{_all}"/>
+            </f:if>
+            <h1 class="sitetitle">
+                <f:link.page pageUid="{site.rootPageId}">
+                    {site.configuration.websiteTitle}
+                </f:link.page>
+            </h1>
+        </div>
+        <f:render partial="Structure/Search" arguments="{_all}"/>
     </div>
     <nav class="page-header-navi" data-scheme="" data-open="false">
         <f:render partial="Navigation/MainMenu" arguments="{_all}"/>

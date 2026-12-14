@@ -7,6 +7,9 @@
     color: contrast-color(var(--secundary-color));
 
 }
+.page-header-bar {
+    display: flex;
+}
 .page-header-logo {
     display: flex;
     height: var(--navigation-height);
