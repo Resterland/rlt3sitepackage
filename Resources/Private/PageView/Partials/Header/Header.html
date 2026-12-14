@@ -18,7 +18,9 @@
                 </f:link.page>
             </h1>
         </div>
-        <f:render partial="Structure/Search" arguments="{_all}"/>
+        <f:if condition="{settings.search.enable}">
+            <f:render partial="Structure/Search" arguments="{_all}"/>
+        </f:if>
     </div>
     <nav class="page-header-navi" data-scheme="" data-open="false">
         <f:render partial="Navigation/MainMenu" arguments="{_all}"/>

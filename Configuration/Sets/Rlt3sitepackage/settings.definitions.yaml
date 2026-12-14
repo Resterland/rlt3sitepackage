@@ -139,7 +139,7 @@ settings:
     default: 'auto'
 
   # Solr Search Form
-  solr.search.enable:
+  search.enable:
     label: 'Enable Search Form'
     category: rlt3sitepackage.header
     type: bool

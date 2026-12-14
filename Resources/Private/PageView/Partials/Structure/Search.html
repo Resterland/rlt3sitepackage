@@ -2,11 +2,8 @@
     xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
     data-namespace-typo3-fluid="true"
 >
-<f:if condition="{settings.solr.search.enable}">
-    <div class="navigation__search">
-        <f:cObject typoscriptObjectPath="lib.searchbox" />
-    </div>
-    <f:else>
+    <div class="search">
+<!--        <f:cObject typoscriptObjectPath="lib.searchbox" />-->
         <form class="search-form" action="/search" method="get" role="search">
             <input
                 id="search-input"
@@ -17,6 +14,5 @@
             />
             <button type="submit">Suchen</button>
         </form>
-    </f:else>
-</f:if>
+    </div>
 </html>
