@@ -4,6 +4,7 @@
 >
 <button class="navigation__button" type="button" aria-expanded="false" aria-controls="navigation__popup" aria-label="Toggle navigation"></button>
 <div class="navigation__popup" id="navigation__popup">
+    <div class="navigation__bar">
         <nav class="menu">
             <f:for each="{mainMenu}" as="menuItem">
                 <div class="menu__tab" data-section="{menuItem.title}">
@@ -11,7 +12,8 @@
                         <!-- Item has children -->
                         <f:then>
                             <rl-dropdown loaded="">
-                                <button class="menu__tab-button" type="button" slot="button" aria-expanded="false" aria-controls="">
+                                <button class="menu__tab-button" type="button" slot="button" aria-expanded="false"
+                                        aria-controls="">
                                     <span class="menu__tab-label">{menuItem.title}</span>
                                 </button>
                                 <div class="menu__panel" slot="dropdown" id="">
@@ -30,8 +32,10 @@
                                                     <!-- Subitem has children -->
                                                     <f:then>
                                                         <rl-dropdown loaded="">
-                                                            <button class="menu__tab-button" type="button" slot="button" aria-expanded="false" aria-controls="">
-                                                                <span class="menu__tab-label">{menuItemLevel2.title}</span>
+                                                            <button class="menu__tab-button" type="button" slot="button"
+                                                                    aria-expanded="false" aria-controls="">
+                                                                <span
+                                                                    class="menu__tab-label">{menuItemLevel2.title}</span>
                                                             </button>
                                                             <div class="menu__panel" slot="dropdown" id="">
                                                                 <p class="menu__panel-title">
@@ -93,6 +97,7 @@
                 </div>
             </f:for>
         </nav>
+    </div>
     <f:render partial="Structure/Search" arguments="{_all}"/>
 </div>
 

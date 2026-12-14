@@ -89,12 +89,16 @@
 }
 /* Popup */
 .navigation__popup {
-    /*display: none;
+    display: none;
+    /*
     grid-column: 1 / -1;
     justify-self: stretch;*/
 }
 .page-header-navi[data-open="true"] .navigation__popup {
     display: block;
+}
+.navigation__bar {
+    display:flex;
 }
 /* Dropdown navbar START */
 /* Tab Button */
@@ -179,7 +183,7 @@
     }
     /* Popup */
     .navigation__popup {
-        /*display: contents;*/
+        display: contents;
     }
     /* Button */
     .navigation__button {
