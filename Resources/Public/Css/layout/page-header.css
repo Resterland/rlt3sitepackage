@@ -185,7 +185,7 @@
     }
     /* Button */
     .navigation__button {
-        /*display: none;*/
+        display: none;
     }
     /* Dropdown navbar START */
     .header-nav {
