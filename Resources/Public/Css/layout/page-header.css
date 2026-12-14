@@ -153,14 +153,11 @@
 /* Panel */
 .menu__panel {
     position: absolute;
-    right: 0;
-    left: 0;
+    /*right: 0;
+    left: 0;*/
+    padding: 0 0.5rem;
     z-index: 1; /* prevents menu foldout to be drawn below language chooser */
-
-    margin-top: 5rem;
-
-    /*background: var(--secundary-color);*/
-    background: inherit;
+    background: var(--secundary-color);
 }
 /* Title */
 .menu__panel-title::after {
