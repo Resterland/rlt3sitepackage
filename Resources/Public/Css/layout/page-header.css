@@ -109,7 +109,8 @@
 .menu__tab-button {
     display: flex;
     align-items: center;
-    margin: 0;
+    margin: 0.25rem 0.5rem;
+    padding: 0 0.5rem;
     font: inherit;
     white-space: nowrap;
     gap: var(--gap);
@@ -156,14 +157,6 @@
     height: 1px;
     content: "";
     /*background: var(--error-color);*/
-}
-.menu__tab {
-    margin: 0 0.5rem;
-    padding: 0 0.5rem;
-}
-.menu__tab ul {
-    margin: 0 0.5rem;
-    padding: 0 0.5rem;
 }
 
 .breadcrumb-bar {
