@@ -1,7 +1,8 @@
 .page-header {
-    /* display: grid;
+    /*
   gap: var(--gap);
    padding: 0 var(--gap);*/
+    display: grid;
     background: var(--secundary-color);;
     color: contrast-color(var(--secundary-color));
 
@@ -48,7 +49,7 @@
     }
 }
 .page-header-navi {
-    display: flex;
+    display: grid;
     /*
     align-items: center;
     justify-content: space-around;
@@ -65,9 +66,10 @@
     outline-offset: -2px;
     background-color: transparent;
     border: none;
+    justify-self: end;
 
     &:hover {
-        background-color: contrast-color(var(--interactive-color));
+        background-color: var(--interactive-color);
     }
     &::before {
         display: block;
@@ -193,7 +195,7 @@
         display: flex;
         align-items: center;
         column-gap: var(--gap);
-        justify-content: space-between;
+        justify-content: space-evenly;
     }
 
 }
