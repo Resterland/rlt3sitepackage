@@ -73,7 +73,7 @@
     justify-self: end;
     background-color: var(--interactive-color);
 
-    /*&:is([aria-expanded="true"],
+   /* &:is([aria-expanded="true"],
     :hover) {
         background: contrast-color(var(--interactive-color));
         color: var(--interactive-color);
@@ -122,10 +122,10 @@
     /* padding: var(--menu-button-padding);
      border: none;*/
 
-    &:is([aria-expanded="true"], :hover) {
+    /*&:is([aria-expanded="true"], :hover) {
         background: contrast-color(var(--interactive-color));
         color: var(--interactive-color);
-    }
+    }*/
 
     /* Arrow & Icon */
     &::before,
@@ -153,7 +153,12 @@
 .menu__tab-label[data-type="short"] {
     display: none;
 }
-/* Panel */
+.menu__tab-link {
+    &:hover {
+        padding: 0 0.25rem;
+    }
+}
+/* Menu Panel */
 .menu__panel {
     position: absolute;
     /*right: 0;
@@ -163,7 +168,7 @@
     z-index: 50; /* prevents menu foldout to be drawn below language chooser */
     background: var(--secundary-color);
 }
-/* Title */
+/* Menu Panel Title */
 .menu__panel-title::after {
     position: relative;
     display: block;
