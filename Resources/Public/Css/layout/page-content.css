@@ -15,7 +15,7 @@ article {
 }
 .aside-left,
 .aside-right {
-    /*padding: 0.5rem 0.75rem;*/
+    padding: 0 0.25rem;
 }
 .aside-left {
     background: var(--success-color);
@@ -37,7 +37,7 @@ article {
         flex-grow: 3;
     }
     .aside-left {
-        border-right: 1px solid var(--neutral-color);
+        border-right: 0.125rem solid var(--neutral-color);
     }
     .aside-right {
         border-left: 1px solid var(--neutral-color);

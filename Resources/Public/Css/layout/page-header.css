@@ -161,7 +161,6 @@
     position: absolute;
     /*right: 0;
     left: 0;*/
-    width: 10rem;
     padding: 0 0.5rem;
     z-index: 50; /* prevents menu foldout to be drawn below language chooser */
     background: var(--secundary-color);
