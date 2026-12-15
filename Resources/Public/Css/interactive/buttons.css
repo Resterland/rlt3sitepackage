@@ -2,4 +2,10 @@ button {
     cursor: pointer;
     background: var(--interactive-color);
     color: contrast-color(var(--interactive-color));
+
+    &:is([aria-expanded="true"],
+    :hover) {
+        background: contrast-color(var(--interactive-color));
+        color: var(--interactive-color);
+    }
 }
