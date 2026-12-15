@@ -1,5 +1,5 @@
 main {
-    /*padding: 0.5rem 0.75rem;*/
+    padding: 0.5rem 0.75rem;
     background: var(--neutral-color);
     color: contrast-color(var(--neutral-color));
 
@@ -9,6 +9,9 @@ main {
         background: var(--interactive-color);
         color: var(--interactive-text);
     }*/
+}
+.add-banner {
+    vertical-align: center;
 }
 article {
     font-family: var(--font-family-serif);
