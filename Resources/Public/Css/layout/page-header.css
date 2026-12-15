@@ -119,10 +119,10 @@
     /* padding: var(--menu-button-padding);
      border: none;*/
 
-    &:is([aria-expanded="true"], :hover) {
+    /*&:is([aria-expanded="true"], :hover) {
         background: contrast-color(var(--interactive-color));
         color: var(--interactive-color);
-    }
+    }*/
 
     /* Arrow & Icon */
     &::before,
@@ -155,6 +155,7 @@
     position: absolute;
     /*right: 0;
     left: 0;*/
+    width: 10rem;
     padding: 0 0.5rem;
     z-index: 50; /* prevents menu foldout to be drawn below language chooser */
     background: var(--secundary-color);
@@ -165,7 +166,6 @@
     display: block;
     height: 1px;
     content: "";
-    /*background: var(--error-color);*/
 }
 
 .breadcrumb-bar {
