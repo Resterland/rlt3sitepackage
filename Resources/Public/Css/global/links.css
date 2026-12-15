@@ -14,8 +14,7 @@ a:focus {
 }
 */
 
-a:hover,
-:is[aria-expanded="true"]
+a:hover
 {
     text-decoration: none;
     background: contrast-color(var(--interactive-color));

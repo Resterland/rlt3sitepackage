@@ -71,9 +71,12 @@
     /*outline-offset: -2px;*/
     border: none;
     justify-self: end;
+    background-color: var(--interactive-color);
 
-    &:hover {
-        background-color: var(--interactive-color);
+    &:is([aria-expanded="true"],
+    :hover) {
+        background: contrast-color(var(--interactive-color));
+        color: var(--interactive-color);
     }
     &::before {
         display: block;
@@ -119,10 +122,10 @@
     /* padding: var(--menu-button-padding);
      border: none;*/
 
-    /*&:is([aria-expanded="true"], :hover) {
+    &:is([aria-expanded="true"], :hover) {
         background: contrast-color(var(--interactive-color));
         color: var(--interactive-color);
-    }*/
+    }
 
     /* Arrow & Icon */
     &::before,
