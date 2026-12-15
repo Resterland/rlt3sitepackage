@@ -1,5 +1,4 @@
-#b-gold .b-gold_r-link,
-#b-gold .b-gold__link,
-#b-gold .b-gold_link {
-    color: Aqua !important;
+#b-gold a:hover {
+    text-decoration: none;
+    background: none;
 }
