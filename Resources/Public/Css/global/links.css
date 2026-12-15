@@ -24,12 +24,14 @@ a:hover
 a:active,
 [data-current] {
     text-decoration: none;
+    background: var(--interactive-color);
+    color: contrast-color(var(--interactive-color));
 }
 .active,
 .current {
     text-decoration: none;
-    /*color: contrast-color(var(--interactive-text));
-    background: var(--interactive-color);*/
+    background: var(--interactive-color);
+    color: contrast-color(var(--interactive-color));
     a:hover {
         text-decoration: none;
     }
