@@ -41,9 +41,9 @@ article {
         flex-grow: 3;
     }
     .aside-left {
-        border-right: 0.125rem solid contrast-color(var(--neutral-color));
+        border-right: 0.025rem solid contrast-color(var(--neutral-color));
     }
     .aside-right {
-        border-left: 1px solid contrast-color(var(--neutral-color));
+        border-left: 0.025rem solid contrast-color(var(--neutral-color));
     }
 }
