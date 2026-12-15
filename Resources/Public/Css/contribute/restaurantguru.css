@@ -1,5 +1,5 @@
-.b-gold_r-link,
-.b-gold__link {
+#b-gold .b-gold_r-link,
+#b-gold .b-gold__link {
     color: var(--neutral-color);
     &:hover {
         text-decoration: none;
