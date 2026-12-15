@@ -1,5 +1,5 @@
 .b-gold_r-link {
-    a:hover
+    &:hover
     {
         text-decoration: none;
         background: contrast-color(var(--interactive-color));

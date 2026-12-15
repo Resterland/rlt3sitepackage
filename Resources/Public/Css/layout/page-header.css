@@ -153,10 +153,8 @@
 .menu__tab-label[data-type="short"] {
     display: none;
 }
-.menu__tab-link {
-    &:hover {
+.menu__tab {
         padding: 0 0.25rem;
-    }
 }
 /* Menu Panel */
 .menu__panel {
