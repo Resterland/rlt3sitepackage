@@ -29,7 +29,7 @@
         calc(h + var(--h-80))
         ),
         oklch(from var(--white)
-        calc(l - 0.55)
+        calc(l - 0.75)
         calc(c + var(--c-085))
         calc(h + var(--h-80))
         )
