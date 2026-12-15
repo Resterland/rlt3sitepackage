@@ -1,4 +1,5 @@
-#b-gold .b-gold_r-link, #b-gold .b-gold__link, #b-gold .b-gold_link {
-    color: #fff !important;
-    color: purple;
+#b-gold .b-gold_r-link,
+#b-gold .b-gold__link,
+#b-gold .b-gold_link {
+    color: Aqua !important;
 }
