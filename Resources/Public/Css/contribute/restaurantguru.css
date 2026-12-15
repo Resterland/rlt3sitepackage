@@ -1,7 +1,8 @@
-a.b-gold_r-link {
+.b-gold_r-link,
+.b-gold__link {
+    color: var(--neutral-color);
     &:hover {
         text-decoration: none;
-        background: contrast-color(var(--interactive-color));
         color: var(--interactive-color);
     }
 }
