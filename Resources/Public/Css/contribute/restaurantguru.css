@@ -1,4 +1,4 @@
 #b-gold a:hover {
     text-decoration: none;
-    background: none;
+    background: var(--interactive-color);
 }
