@@ -1,7 +1,7 @@
 main {
     padding: 0.5rem 0.75rem;
-    background: var(--neutral-color);
-    color: contrast-color(var(--neutral-color));
+   /* background: var(--neutral-color);
+    color: contrast-color(var(--neutral-color));*/
 
     /*&a:hover,
     [aria-expanded="true"]
@@ -22,12 +22,12 @@ article {
     padding: 0 0.25rem;
 }
 .aside-left {
-    background: var(--success-color);
-    color: contrast-color(var(--success-color));
+    /*background: var(--success-color);
+    color: contrast-color(var(--success-color));*/
 }
 .aside-right {
-    background: var(--warning-color);
-    color: contrast-color(var(--warning-color));
+   /* background: var(--warning-color);
+    color: contrast-color(var(--warning-color));*/
 }
 /* media queries equal or larger than 62.5rem */
 @media (width > 62.49rem) {
@@ -41,9 +41,9 @@ article {
         flex-grow: 3;
     }
     .aside-left {
-        border-right: 0.125rem solid var(--neutral-color);
+        border-right: 0.125rem solid contrast-color(var(--neutral-color));
     }
     .aside-right {
-        border-left: 1px solid var(--neutral-color);
+        border-left: 1px solid contrast-color(var(--neutral-color));
     }
 }
