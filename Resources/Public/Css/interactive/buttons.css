@@ -4,7 +4,7 @@ button {
     color: contrast-color(var(--interactive-color));
 
     &:is([aria-expanded="true"],
-    :hover) {
+    &:hover) {
         background: contrast-color(var(--interactive-color));
         color: var(--interactive-color);
     }
